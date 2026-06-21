@@ -1,0 +1,16 @@
+Employee_ID,Name,Department,Age,Salary,Experience,City
+1,Rahul,IT,25,35000,2,Hyderabad
+2,Priya,HR,28,42000,4,Chennai
+3,Arjun,Finance,32,55000,7,Bangalore
+4,Sneha,IT,,48000,5,Hyderabad
+5,Ravi,Sales,29,39000,3,Mumbai
+6,Anjali,HR,31,45000,6,Chennai
+7,Kiran,Finance,45,120000,18,Delhi
+8,Meena,IT,26,,2,Hyderabad
+9,Raj,Sales,27,38000,3,Mumbai
+10,Pooja,HR,30,44000,5,Chennai
+11,Rahul,IT,25,35000,2,Hyderabad
+12,Vikram,Finance,50,500000,25,Delhi
+13,Divya,Sales,,41000,4,Mumbai
+14,Nikhil,IT,29,47000,5,Hyderabad
+15,Sonal,HR,33,46000,8,Chennai
